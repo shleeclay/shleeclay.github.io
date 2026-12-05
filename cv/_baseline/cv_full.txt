@@ -180,7 +180,7 @@ Invited Lectures & Workshops  (20+ sessions, 2022 — 2026)
 • Hyundai NGV — GIS·DBMS courses and AI-powered QGIS-MCP automation	2025 — 2026
 • Gumi Urban Corporation — Sewerage design-standards course for wastewater-sector professionals	2026
 • Incheon Urban Regeneration Center — QGIS analysis and visualization of urban-regeneration sites	2026
-• Korea Water & Wastewater Works Association (KWWA) — Water-environment engineering QGIS tool-master course (basic & advanced)	2026
+• Korea Water & Wastewater Works Association (KWWA) — Water-environment engineering QGIS tool-master courses	2026
 • Korea Engineering Consultants Corp. (KECC) — QGIS × MCP for environmental impact assessment	2026
 • Hanyang Cyber University — QGIS spatial analysis and visualization (beginner to advanced)	2026
 • Korea Water Resources Corp. (K-water) — Q-GIS practice for water-sector professionals	2023 — 2025

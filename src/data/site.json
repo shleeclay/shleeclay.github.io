@@ -517,6 +517,7 @@
       "online":   { "ko": "온라인 강의", "en": "Online class" }
     },
     "items": [
+      { "date": "2026/11/25", "dateEnd": "2026/12/01", "type": "special", "students": 10,  "url": "",                   "host": { "ko": "한국상하수도협회",            "en": "Korea Water & Wastewater Works Association (KWWA)" },      "title": { "ko": "78기 물환경 엔지니어링 TOOL 마스터 과정", "en": "78th Water-Environment Engineering Tool Master Course" } },
       { "date": "2026/10/15", "dateEnd": "2026/10/16", "type": "special", "students": 30,  "url": "",                   "host": { "ko": "국립한밭대학교",              "en": "Hanbat National University" },                             "title": { "ko": "QGIS Python 자동화와 데이터 모델 분석 자동화", "en": "QGIS Python automation and automated data-model analysis" } },
       { "date": "2026/10/12", "dateEnd": "2026/10/14", "type": "special", "students": 15,  "url": "",                   "host": { "ko": "현대NGV",                      "en": "Hyundai NGV" },                       "title": { "ko": "AI를 활용한 QGIS MCP 활용 업무 자동화", "en": "AI-powered task automation with QGIS MCP" } },
       { "date": "2026/09/10", "dateEnd": "",           "type": "special", "students": 12,  "url": "",                   "host": { "ko": "구미도시공사",                "en": "Gumi Urban Corporation" },                              "title": { "ko": "하수도 설계기준 해설 과정", "en": "Sewerage Design Standards Course" } },
