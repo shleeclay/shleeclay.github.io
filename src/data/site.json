@@ -83,12 +83,12 @@
       "en": ["Forest vertical structure (LiDAR)", "GEDI · Spaceborne LiDAR", "Urban ecosystems · Green infrastructure", "Remote sensing · Satellite analysis", "Wildlife monitoring (UAV / thermal)", "GIS · Spatial analysis"]
     },
     "stats": [
-      { "label": { "ko": "게재 논문",   "en": "Publications" },          "value": "{pub}",    "unit": { "ko": "편",    "en": "papers" } },
-      { "label": { "ko": "학회 발표 · 초청 강연", "en": "Conference talks · Invited talks" }, "value": "{conf}/{invitedTalks}", "unit": { "ko": "건",    "en": "presentations" } },
-      { "label": { "ko": "연구 과제",   "en": "Projects" },              "value": "12+",  "unit": { "ko": "건",    "en": "projects" } },
-      { "label": { "ko": "특허",        "en": "Patents" },               "value": "{pat}",   "unit": { "ko": "건",    "en": "patents" } },
-      { "label": { "ko": "대학 정규 강의 · 특강", "en": "University & special lectures" }, "value": "{univ}/{invitedSessions}", "unit": { "ko": "건", "en": "lectures" } },
-      { "label": { "ko": "온라인 강의", "en": "Online lectures" },        "value": "{onlineStudents}", "unit": { "ko": "수강생 · {online}개 과정", "en": "students · {online} courses" } }
+      { "label": { "ko": "게재 논문",   "en": "Publications" },          "value": "{pub}",    "unit": { "ko": "편",    "en": "papers" }, "href": "#publications" },
+      { "label": { "ko": "학회 발표 · 초청 강연", "en": "Conference talks · Invited talks" }, "value": "{conf}/{invitedTalks}", "unit": { "ko": "건",    "en": "presentations" }, "href": "#conferences" },
+      { "label": { "ko": "연구 과제",   "en": "Projects" },              "value": "12+",  "unit": { "ko": "건",    "en": "projects" }, "href": "#projects" },
+      { "label": { "ko": "특허",        "en": "Patents" },               "value": "{pat}",   "unit": { "ko": "건",    "en": "patents" }, "href": "#patents" },
+      { "label": { "ko": "대학 정규 강의 · 특강", "en": "University & special lectures" }, "value": "{univ}/{invitedSessions}", "unit": { "ko": "건", "en": "lectures" }, "href": "#teaching" },
+      { "label": { "ko": "온라인 강의", "en": "Online lectures" },        "value": "{onlineStudents}", "unit": { "ko": "수강생 · {online}개 과정", "en": "students · {online} courses" }, "href": "#teaching" }
     ]
   },
 

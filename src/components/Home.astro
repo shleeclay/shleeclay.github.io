@@ -166,7 +166,10 @@ const invitedTypeLabels =
     <!-- Stats grid -->
     <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
       {about.stats.map((stat) => (
-        <div class="stat-box p-4 rounded-2xl bg-base-200/60 border border-base-300/60">
+        <a
+          href={stat.href}
+          class="stat-box block p-4 rounded-2xl bg-base-200/60 border border-base-300/60 transition-colors hover:border-primary/50 hover:bg-base-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary/60"
+        >
           <p class="type-caption text-base-content/70 mb-1">
             <span data-only="ko">{stat.label.ko}</span>
             <span data-only="en">{stat.label.en}</span>
@@ -178,7 +181,7 @@ const invitedTypeLabels =
               <span data-only="en">{fillTokens(stat.unit.en)}</span>
             </span>
           </p>
-        </div>
+        </a>
       ))}
     </div>
   </section>
