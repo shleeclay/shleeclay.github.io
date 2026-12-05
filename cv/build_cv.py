@@ -101,7 +101,7 @@ def _work(kind):
 
 
 # 문장형 표기에서 소문자로 내리면 안 되는 것: 약어 · 고유명사 · 상표
-_KEEP_WORDS = ["LiDAR", "GEDI", "XGBoost", "UAV", "ALS", "MLS", "RGB", "DEM", "DTM", "CHM",
+_KEEP_WORDS = ["LiDAR", "GEDI", "XGBoost", "UAV", "ALS", "MLS", "RGB", "DEM", "DTM", "CHM", "3D",
                "Sentinel-2", "Landsat", "PlanetScope", "Gyeonggi-do", "Korea", "Korean",
                "Japan", "China", "Seoul", "AGU", "ESA", "ICLEE", "JCK", "CES", "KOSERT"]
 _KEEP = {re.sub(r"[^a-z0-9]", "", w.lower()): w for w in _KEEP_WORDS}

@@ -61,6 +61,8 @@ Invited Talks
 • Seunghyeon Lee (2024). Remotely sensed Smartcity ecological value maps. Invited talk, NEF (Neocity Empowerment Forum), Orlando, FL, US.
 Conference Presentations (International)
 First author / presenter unless marked “team”.  10 domestic presentations (KOSERT, KSEE, KILA) available on request.
+• Seunghyeon Lee, Youngkeun Song (2026). 3D structural diversity from LiDAR reshapes forest corridor maps beyond canopy height across an entire province. [Poster] AGU Fall Meeting, San Francisco, CA, US.
+• Seunghyeon Lee, Youngkeun Song (2026). Airborne LiDAR-based forest structural typologies for the integrated assessment of nature-based carbon sinks and ecosystem services. [Oral] KSCC International Conference, Jeju, Republic of Korea.
 • Seunghyeon Lee, Uirin Ha, Heejae Lee, Hyeyeong Choe, Hansoo Kim, Youngkeun Song (2026). Multi-scale forest typologies using novel vertical layer metrics from airborne LiDAR in temperate mixed forests. [Poster] Digital Forestry Int'l Conference, West Lafayette, IN, US.
 • Seunghyeon Lee, Hansoo Kim, Youngkeun Song (2025). Novel LiDAR indices reveal scale-dependent vertical structure and typologies in a temperate forest. [Poster] AGU Fall Meeting, New Orleans, US.
 • Seunghyeon Lee, Hansoo Kim, Youngkeun Song (2024). Quantifying the number of forest stratification layers of city-scale forest and characterizing by forest types. [Poster] AGU Fall Meeting, Washington D.C., US.
