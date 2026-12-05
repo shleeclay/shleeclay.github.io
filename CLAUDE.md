@@ -53,6 +53,7 @@ application_info.xlsx ──┬─▶ build_cv.py (13시트) ─▶ Lee_Seunghye
 1. 출판사 BibTeX 를 cv/citations/original/ 에 원본 그대로 저장
    → individual/ 에 복사 → normalize_bib.py → cd citations && python merge_bib.py && python bib_to_xlsx.py
 2. 표지·PDF·그림 자산을 public/papers/ 명명 규칙(slug)으로 준비 (public/papers/README.md)
+   — 표지는 PDF 만 있으면 add_paper.py 가 1페이지를 자동 렌더한다 (cv/pdf_cover.py, 특허는 --kind patents → _figures_inbox 로)
 3. spec JSON 작성 — 양식: cv/add_paper_spec_example.json (실제 #12 JKILA 의 spec)
    여기서만 입력: Role(first/co) · Index(SCIE/ESCI/KCI) · IF · Quartile · 저자순위 · 총저자수 · 게재일자
 4. python add_paper.py --spec <spec.json>

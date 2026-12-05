@@ -12,7 +12,7 @@ import site, {
   publications, underReview, conferences, invitedTalks, projects, patents,
   teaching, career, education,
   scholarships, certifications, books,
-  groupByYear, fmtRange, fmtDate, fillTokens,
+  groupByYear, fmtRange, fmtDate, fmtPeriod, fillTokens,
 } from "../data";
 
 // Page language is fixed per route: "/" → ko, "/en" → en
@@ -407,6 +407,13 @@ const invitedTypeLabels =
                     {' · '}
                     <span data-only="ko">{c.venue.ko}</span>
                     <span data-only="en">{c.venue.en}</span>
+                    {c.period && (
+                      <span class="text-base-content/50">
+                        {' · '}
+                        <span data-only="ko">{fmtPeriod(c.period)} 개최</span>
+                        <span data-only="en">held {fmtPeriod(c.period)}</span>
+                      </span>
+                    )}
                   </p>
                 </div>
               </div>

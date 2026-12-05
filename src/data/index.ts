@@ -75,6 +75,7 @@ export type Conference = {
   venue: Bi;
   authors: string[];
   title: Bi;
+  period?: string;   // 학회 개최기간 — xlsx '개최기간' 원문 (예: 2026/12/07–2026/12/11)
 };
 
 // 초청 강연 — 남의 과목·행사에 1~2시간 초청된 강연·발표 (학회 초청 세션 포함).
@@ -207,6 +208,17 @@ export function fmtDate(d: string): string {
   if (!d) return '';
   const cleaned = d.replace(/[\-\/]/g, '.');
   return cleaned.slice(2);
+}
+// '2026/12/07–2026/12/11' → '12.07 – 12.11' (연도는 발표일 열에 이미 있어 생략)
+export function fmtPeriod(p: string): string {
+  if (!p) return '';
+  const parts = p.split(/\s*[–—~]\s*/);
+  const md = (s: string) => {
+    const m = s.trim().match(/^\d{4}[./-](\d{1,2})[./-](\d{1,2})$/);
+    return m ? `${m[1].padStart(2, '0')}.${m[2].padStart(2, '0')}` : s.trim();
+  };
+  if (parts.length === 2) return `${md(parts[0])} – ${md(parts[1])}`;
+  return p;
 }
 export function fmtRange(start: string, end: string | null | undefined): string {
   if (!start) return '';

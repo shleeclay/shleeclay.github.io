@@ -49,6 +49,8 @@ patents/
 ## 표지 이미지 만드는 법
 
 1. **KIPRIS 또는 발급된 특허증 PDF**에서 1페이지를 이미지로 export.
+   자동: `python cv/pdf_cover.py <pdf> --kind patents --slug <파일명>` →
+   `_figures_inbox/patents/<파일명>.png` (gitignore 영역) 에 생성. 마스킹 후 `covers/` 로 옮긴다.
 2. **민감 정보 마스킹**: 주민등록번호·주소 등은 가림. 출원/등록 번호·발명자·출원인·등록일만 노출.
 3. **권장 사양**: A4 세로 비율(210:297). 빌드 시 자동으로 800px webp로 변환됨.
 

@@ -43,6 +43,12 @@ papers/
 
 ## 표지 이미지 만드는 법
 
+**기본: 자동 생성.** `cv/add_paper.py` 가 spec 에 `pdf_src` 만 있고 cover 자산이 없으면
+PDF 1페이지를 300dpi 로 렌더해 `covers/<slug>.webp` 마스터를 만든다 (`cv/pdf_cover.py`).
+단독 실행: `python cv/pdf_cover.py <pdf> --kind papers --slug <slug>`
+지금까지의 표지 전부가 이 방식(논문 1페이지)으로 만들어져 있어 스타일도 일관된다.
+
+수동 대안 (특별한 경우만):
 1. **저널 표지 캡처**: 출판 저널 홈페이지에서 해당 호(volume/issue)의 cover image 다운로드.
 2. **논문 PDF 1페이지 캡처**: PDF 첫 페이지를 그래픽으로 캡처 (PowerPoint, Adobe, Preview 등에서 PDF → 이미지 export). A4 비율(210×297)을 유지하면 카드 안에 정확히 fit.
 3. **Graphical abstract 활용**: 일부 저널은 graphical abstract를 제공 — 그것도 OK.

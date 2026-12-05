@@ -144,6 +144,12 @@ for it in site["conferences"]["items"]:
     put_pair(it, "venue", r["장소(KO)"], r["Venue(EN)"], w)
     put_pair(it, "title", r["발표제목(KO)"], r["Title(EN)"], w)
     put_list(it, "authors", r["Authors"], w)
+    # 개최기간 — 국소 치환은 기존 키의 값만 바꿀 수 있다. 키 삽입은 사람이 한다.
+    pv = r.get("개최기간")
+    if "period" in it:
+        put(it, "period", pv, w)
+    elif not blank(pv):
+        UNMATCHED.append(f'{w} xlsx 개최기간 있음({pv}) — site.json 항목에 "period" 키 수동 추가 필요')
 
 # ── 초청 강연: (Date 또는 Year) + 제목 앞부분으로 매칭 ───────────────
 def ikey(d, y, t):

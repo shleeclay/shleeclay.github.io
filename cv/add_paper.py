@@ -123,6 +123,15 @@ def copy_assets(spec):
             shutil.copy2(src, dst)
             print(f"{sub}/{os.path.basename(dst)} 복사")
 
+    # 표지 자동 생성 — cover 자산이 없고 PDF 가 있으면 1페이지를 렌더한다.
+    # 웹용 800px 파생본은 빌드의 optimize-images.mjs 가 만든다.
+    if not glob.glob(os.path.join(PAPERS, "covers", spec["slug"] + ".*")):
+        pdf_path = os.path.join(PAPERS, "pdfs", spec["slug"] + ".pdf")
+        if os.path.exists(pdf_path):
+            from pdf_cover import render_cover
+            render_cover(pdf_path, os.path.join(PAPERS, "covers", spec["slug"] + ".webp"),
+                         kind="papers")
+
 
 def insert_site_item(spec, pub_id):
     s = io.open(SITE, encoding="utf-8").read()

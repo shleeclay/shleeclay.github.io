@@ -136,8 +136,9 @@ Assessment scheme and ecosystem-restoration model by degradation type
 2018 — 2020 · Korean Ministry of Environment · Role: Researcher · PI: Prof. Youngkeun Song (SNU) · $257K
 Performed land-cover classification using satellite imagery
 Patents (Republic of Korea)
-9 registered, 2 pending.
+10 registered, 2 pending.
 Registered
+• Forest carbon-storage estimation and long-term prediction system using airborne LiDAR, satellite imagery, and forest type maps. Registered Nov 2026 · Seoul National University
 • Monitoring halophyte distribution from multi-period vegetation indices in coastal wetlands. Registered Sep 2026 · Seoul National University
 • Quantitative assessment and automatic classification of wildfire damage using spaceborne LiDAR. Registered Aug 2026 · Seoul National University & Dankook Univ.
 • System and method for providing a tree-management platform. Registered Sep 2025 · Seunghyeon Lee
