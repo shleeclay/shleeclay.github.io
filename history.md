@@ -635,3 +635,16 @@
 - 발표자료(PPT) 슬라이드 생성 및 PDF 변환 기능 업데이트
 - 논문 및 발표자료 관련 협업 과정에서 발생한 질문에 답변 및 내용 수정
 
+## 2026-12-05
+
+* `application_info.xlsx` 파일에서 학회 발표 관련 데이터를 기반으로 `site.json` 및 CV 파일 업데이트
+* `build_cv.py` 파일의 `_KEEP_WORDS` 목록에 "3D"를 추가하여 특정 용어가 소문자화되는 것을 방지
+* `Lee_Seunghyeon_CV_v12.docx` 및 `public/cv/Lee_Seunghyeon_CV.pdf` 파일 업데이트 (국제 학회 발표 14건에서 16건으로 증가)
+* `cv/make_pdf.ps1` 스크립트를 사용하여 CV PDF 파일을 재생성하고 기준선 업데이트
+* `src/data/site.json` 파일에 KSCC 및 AGU 학회 발표 정보를 id 27, 28로 추가
+* `scripts/optimize-images.mjs`를 사용하여 이미지 최적화 및 webp 형식으로 변환
+* `cv/pdf_cover.py` 스크립트를 새로 생성하여 PDF 파일의 첫 페이지를 표지 이미지로 자동 생성하도록 구현
+* `public/papers/README.md` 및 `public/patents/README.md` 파일 업데이트하여 이미지 생성 및 관리 방법 설명 갱신
+* `cv/_sync_site.py` 스크립트를 통해 `application_info.xlsx`의 학회 개최 기간 정보를 `site.json`에 반영하도록 수정
+* `cv/add_paper.py` 스크립트를 수정하여 논문 PDF가 제공될 경우 표지 이미지를 자동으로 생성하도록 기능 추가
+
