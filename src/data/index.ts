@@ -218,7 +218,7 @@ export function fmtPeriod(p: string): string {
     return m ? `${m[1].padStart(2, '0')}.${m[2].padStart(2, '0')}` : s.trim();
   };
   if (parts.length === 2) return `${md(parts[0])} – ${md(parts[1])}`;
-  return p;
+  return md(p);
 }
 export function fmtRange(start: string, end: string | null | undefined): string {
   if (!start) return '';
