@@ -648,3 +648,14 @@
 * `cv/_sync_site.py` 스크립트를 통해 `application_info.xlsx`의 학회 개최 기간 정보를 `site.json`에 반영하도록 수정
 * `cv/add_paper.py` 스크립트를 수정하여 논문 PDF가 제공될 경우 표지 이미지를 자동으로 생성하도록 기능 추가
 
+## 2026-12-06
+
+- `Home.astro` 수정하여 CV의 통계 박스가 클릭 시 해당 섹션으로 이동하는 링크로 변경
+- `site.json` 파일에 각 통계 항목의 `href` 필드 추가
+- `patch_sitejson_stats_href.py` 스크립트를 생성하여 `site.json` 파일 업데이트
+- `_sync_site.py` 스크립트 실행하여 `site.json` 파일 변경 사항 없음 확인
+- Astro 사이트 빌드를 통해 통계 박스 앵커 링크 작동 확인
+- `src/components/Home.astro` 및 `src/data/site.json` 파일 변경 사항 커밋 및 푸시
+- 메인 리포지토리(`research`)에 `shleeclay.github.io` 리포지토리의 포인터 업데이트 커밋
+- `application_info.xlsx` 파일에서 논문, 특허, 자격증 데이터를 추출하여 IRIS 등록용 엑셀 파일 생성
+
