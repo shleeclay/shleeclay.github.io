@@ -68,3 +68,6 @@ cv/refs/
 
 # 2026-10-08: 동료 인수인계 전달물 (HANDOVER.md + Personal 시트 비운 xlsx 템플릿) — 비공개 채널로만 전달
 _handover/
+
+# 특허 출원·등록 원본 서류 (출원서에 발명자 개인정보 포함 — 공개 저장소에 올리지 않는다)
+cv/patent_docs/

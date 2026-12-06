@@ -72,8 +72,8 @@ First author / presenter unless marked “team”.  10 domestic presentations (K
 • Landscape & Ecological Planning Lab (2023). Property information analysis study of Gyeonggi-do Province biotope. [Oral, team] JCK Symposium (18th), Kyoto, Japan.
 • Seunghyeon Lee, Youngkeun Song (2023). Wildfire driven forest vegetation height change comparison. [Poster] JCK Symposium (18th), Kyoto, Japan.
 • Seunghyeon Lee, Youngkeun Song (2023). The impacts of fire-induced disturbances on tree height and structure: using GEDI derived variables. [Poster] ESA Annual Meeting, Portland, OR, US.
-• Seunghyeon Lee, Youngkeun Song (2022). Monitoring structural change of fire-induced forest vegetation using GEDI. [Oral] ICLEE (12th), Online.
 • Seunghyeon Lee, Youngkeun Song (2022). Comparison of GEDI and aerial laser scanning dataset according to leaf-on and leaf-off seasons. [Oral] AGU Fall Meeting, Chicago, IL, US / Online.
+• Seunghyeon Lee, Youngkeun Song (2022). Monitoring structural change of fire-induced forest vegetation using GEDI. [Oral] ICLEE (12th), Online.
 • Seunghyeon Lee, Dennis Heejoon Choi, Youngkeun Song (2022). Classification of tree species and forest floor using XGBoost algorithm with accurate forest map, airborne LiDAR data, and satellite images. [Video] World Forestry Congress (15th), Seoul, Republic of Korea.
 • Seunghyeon Lee, Sung-Ho Kil, Youngkeun Song (2022). Feasibility analyses of real-time detection of wildlife using UAV-derived thermal and RGB images. [Poster] World Forestry Congress (15th), Seoul, Republic of Korea.
 • Seunghyeon Lee, DaeYeol Kim, Dennis Heejoon Choi, Hansoo Kim, Youngkeun Song (2021). Detecting individual broad-leaved trees by trunk extraction method using leaf-off airborne LiDAR datasets. [Poster] AGU Fall Meeting, New Orleans, LA, US / Online.
