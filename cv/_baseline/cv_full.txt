@@ -127,7 +127,7 @@ Monitoring and simulation of climate conditions by spatial type
 2020 · The Seoul Institute · Role: Researcher · PI: Prof. Youngkeun Song (SNU)
 Acquired and analyzed field measurements of particulate matter and temperature/humidity by urban spatial type
 Ran ENVI-met microclimate simulations and designed green-space planting plans for PM reduction, predicting post-implementation outcomes
-→ Related outputs:  LST estimation comparison — satellite / simulation / UAV (KOSERT 2026); outdoor thermal-comfort optimization patent (reg. 2022)
+→ Related outputs:  Outdoor thermal-comfort optimization patent (reg. 2022)
 Customized habitat-management technique for urban species
 2019 — 2022 · Korean Ministry of Environment · Role: Researcher · PI: Prof. Chan Park (Univ. of Seoul) · $525K
 Developed a wildlife-detection method using thermal UAV imagery
