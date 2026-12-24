@@ -181,7 +181,7 @@ st.font.name = BODYFONT
 st.font.size = Pt(10)
 st.font.color.rgb = INK
 st.paragraph_format.space_after = Pt(0)
-st.paragraph_format.line_spacing = 1.13
+st.paragraph_format.line_spacing = 1.11
 
 # ---- font-size scale (single source of truth for the v8 readability pass) ----
 # Maps every legacy point size used in the call sites below to its new value, so the
@@ -630,6 +630,7 @@ projects = [(r["CV 과제명(EN)"], r["Institute(EN)"],
 for title, funder, period, role, pi, budget, bullets, outputs in projects:
     # 제목이 매우 길어 우측탭 기간이 잘리던 문제 → 제목은 전체 폭, 기간은 상세줄 맨 앞으로 이동
     p = doc.add_paragraph(); p.paragraph_format.space_before = Pt(4)
+    p.paragraph_format.keep_with_next = True   # 제목만 쪽 끝에 남고 상세줄이 다음 쪽으로 넘어가지 않게
     _set_run(p.add_run(title), 9.5, bold=True)
     ps = doc.add_paragraph()
     _set_run(ps.add_run(f"{period}"), 9, bold=True, color=GREY)

@@ -354,5 +354,19 @@
    "src": "/papers/figures/2026_JKILA_Systematic-Review/fig7.webp",
    "caption": "Indicator weights for each function derived using TF-IDF."
   }
+ ],
+ "13": [
+  {
+   "src": "/papers/figures/2026_JKILA_Generative-AI-Use/fig1.webp",
+   "caption": "Frequency of use by generative AI tool."
+  },
+  {
+   "src": "/papers/figures/2026_JKILA_Generative-AI-Use/fig2.webp",
+   "caption": "AI use by work task."
+  },
+  {
+   "src": "/papers/figures/2026_JKILA_Generative-AI-Use/fig3.webp",
+   "caption": "Generative AI use by task type across job groups."
+  }
  ]
 }
