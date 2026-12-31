@@ -55,7 +55,7 @@ application_info.xlsx ──┬─▶ build_cv.py (13시트) ─▶ Lee_Seunghye
 2. 표지·PDF·그림 자산을 public/papers/ 명명 규칙(slug)으로 준비 (public/papers/README.md)
    — 표지는 PDF 만 있으면 add_paper.py 가 1페이지를 자동 렌더한다 (cv/pdf_cover.py, 특허는 --kind patents → _figures_inbox 로)
 3. spec JSON 작성 — 양식: cv/add_paper_spec_example.json (실제 #12 JKILA 의 spec)
-   여기서만 입력: Role(first/co) · Index(SCIE/ESCI/KCI) · IF · Quartile · 저자순위 · 총저자수 · 게재일자
+   여기서만 입력: Role(first/co) · Index(SCIE/ESCI/Scopus/KCI, 5절 등재구분 규칙) · IF · Quartile · 저자순위 · 총저자수 · 게재일자
 4. python add_paper.py --spec <spec.json>
    → xlsx 행 + site.json 골격 + figures.json + papers/README 표 + _export_csv/_check_sync 일괄. 멱등(재실행 안전)
 5. python _sync_site.py → "반영할 변경 없음" 확인 → python build_cv.py && python _cv_baseline.py --check
@@ -167,6 +167,10 @@ Work.CV 소속(EN)          = CV 표기      " — Virginia Tech (PI: Prof. Jaey
 - 약어·고유명사는 `_KEEP_WORDS` / `_KEEP_PHRASES` 로 보호한다
   (`LiDAR` `GEDI` `XGBoost` `UAV` `RGB` `Sentinel-2` `Gyeonggi-do Province` 등).
   새 약어가 등장하면 이 목록에 추가한다. 안 하면 `LiDAR` 가 `lidar` 가 된다.
+- **등재구분(Index)은 게재 시점에 등재된 색인을 전부 적는다.** 복수 등재는 높은 색인부터 가운뎃점으로 잇는다(`Scopus · KCI`).
+  국제 색인(SCIE·ESCI·Scopus)이 하나라도 있으면 위 묶음, KCI 만이면 아래 묶음이다 — 발행지가 국내인지는 보지 않는다(FST 가 선례).
+  **IF·Quartile 칸은 JCR 값만.** SJR 분위·CiteScore 를 넣지 않는다.
+  Scopus 등재지를 **처음** 올릴 때 표시 문구 둘을 함께 고친다: `build_cv.py` 논문 섹션 머리말 "(SCIE / ESCI, then KCI …)" 와 `site.json` 의 `groupSci`·`_help`.
 - **제목 끝 마침표는 xlsx 에 넣지 않는다.** 렌더러(`_dot()`)가 붙인다.
 - 기간의 이음표는 **엔대시(–)** 또는 **엠대시(—)** 를 원문대로 쓴다.
   ASCII 하이픈(-)으로 바꾸지 말 것. 과거에 이 전사 오류가 여러 번 있었다.

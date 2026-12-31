@@ -424,6 +424,11 @@ def _monthnum(raw):
     m = _bf(raw, "month").lower()[:3]
     return _MO.get(m, int(m) if m.isdigit() else 0)
 
+# 국제 색인. 복수 등재는 Index 칸에 "Scopus · KCI" 처럼 적고, 하나라도 여기 속하면 위 묶음이다.
+_INTL_INDEXES = {"SCIE", "ESCI", "SCOPUS"}
+def _has_intl_index(index_value):
+    return bool(_INTL_INDEXES & set(re.findall(r"[A-Za-z]+", str(index_value).upper())))
+
 _pubs = []
 for raw in _bib_entries(os.path.join(HERE, "citations", "publications.bib")):
     doi = _bf(raw, "doi")
@@ -437,9 +442,9 @@ for raw in _bib_entries(os.path.join(HERE, "citations", "publications.bib")):
         "journal": _bf(raw, "journal").replace("\\&", "&"),
         "vol": _bf(raw, "volume"), "num": _bf(raw, "number"),
         "pages": _bf(raw, "pages").replace("-", "–"), "doi": doi, "iff": iff, "q": q, "idx": idx,
-        # 국제(SCIE/ESCI)→KCI, newest first, then start page.
+        # 국제 색인(SCIE/ESCI/Scopus)→KCI, newest first, then start page.
         # 등재구분(index)이 있으면 그것으로, 없으면 IF/quartile 유무로 판정한다.
-        "sortk": (0 if idx in ("SCIE", "ESCI") else (0 if (iff or q) else 1),
+        "sortk": (0 if _has_intl_index(idx) else (0 if (iff or q) else 1),
                   -yv, -_monthnum(raw), sp),
     })
 _pubs.sort(key=lambda d: d["sortk"])
