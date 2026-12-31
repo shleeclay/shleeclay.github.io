@@ -704,3 +704,8 @@
 * 'Under Review' 논문 정보를 업데이트했습니다.
 * `project_knu_2026_september.md` 파일을 수정했습니다.
 
+## 2026-12-31
+
+* `build_cv.py` 파일의 논문 정렬 로직에 Scopus 색인 인식을 추가하고, `CLAUDE.md` 파일에 등재구분 규칙을 명확히 기록했습니다.
+* Journal of People, Plants, and Environment (JPPE) 논문의 Scopus 등재 사실을 확인하고, 해당 내용을 `reference_jppe_scopus_kci.md` 메모 파일에 기록했습니다.
+
